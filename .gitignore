@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+classified_queries.csv
+*.egg-info/
+dist/
+build/
